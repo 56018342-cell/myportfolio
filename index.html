@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kavinwit Tanasiribunchai - Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #243B55, #141E30);
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 30px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 30px;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #6EE7F2;
+      box-shadow: 0 0 10px #6EE7F2;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .profile-pic:hover {
+      transform: scale(1.05);
+    }
+
+    .intro {
+      max-width: 600px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+      color: #6EE7F2;
+    }
+
+    header p a {
+      color: #ddd;
+      text-decoration: none;
+    }
+
+    header p a:hover {
+      color: #6EE7F2;
+      text-decoration: underline;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      position: relative;
+    }
+
+    nav a::after {
+      content: '';
+      display: block;
+      width: 0;
+      height: 2px;
+      background: #6EE7F2;
+      transition: width 0.3s;
+      margin: auto;
+    }
+
+    nav a:hover::after {
+      width: 100%;
+    }
+
+    section {
+      padding: 60px 15%;
+    }
+
+    h2 {
+      color: #6EE7F2;
+      font-size: 1.8rem;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    footer {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 20px;
+      text-align: center;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    .btn {
+      padding: 10px 25px;
+      margin-top: 15px;
+      background: #6EE7F2;
+      color: #000;
+      font-weight: bold;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn:hover {
+      background: #4fc2cc;
+      transform: scale(1.05);
+    }
+
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+      }
+
+      .intro {
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 8px;
+      }
+
+      section {
+        padding: 40px 10%;
+      }
+
+      .profile-pic {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+  <img src="your-photo.jpeg" alt="Profile Picture" class="profile-pic" />
+  <div class="intro">
+    <h1>Kavinwit Tanasiribunchai</h1>
+    <p><a href="https://chindamanee.ac.th/" target="_blank" rel="noopener noreferrer">Year 11 · Chindamanee Cambridge Program School</a></p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#whatido">What I Do</a>
+      <a href="#hobbies">What I Like</a>
+      <a href="#goals">My Goals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- About -->
+<section id="about">
+  <h2>About Me</h2>
+  <div class="card">
+    <p>Hello! My name is <b>Kavinwit Tanasiribunchai</b>. I am currently a Year 11 student studying in the 
+    <b><a href="https://chindamanee.ac.th/" target="_blank" rel="noopener noreferrer" style="color: #6EE7F2;">Chindamanee Cambridge Program School</a></b>. This portfolio is a simple way to introduce myself and share what I do, what I like, and my goals.</p>
+  </div>
+</section>
+
+<!-- What I Do -->
+<section id="whatido">
+  <h2>What I Do</h2>
+  <div class="card">
+    <p>As a Year 11 student, I focus on my studies and school activities. Some of the main things I do include:</p>
+    <ul>
+      <li>Study</li>
+      <li>Working on group projects and school assignments</li>
+      <li>Participating in class discussions and activities</li>
+    </ul>
+  </div>
+</section>
+
+<!-- What I Like -->
+<section id="hobbies">
+  <h2>What I Like</h2>
+  <div class="card">
+    <p>Outside of school, I enjoy:</p>
+    <ul>
+      <li>Learning new things
+      <li>Exploring science and technology ideas</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Goals -->
+<section id="goals">
+  <h2>My Goals</h2>
+  <div class="card">
+    <p>Looking ahead, my goals are:</p>
+    <ul>
+      <li>To continue improving in my studies</li>
+      <li>To learn new skills that will help me in the future</li>
+      <li>To prepare for university and future opportunities</li>
+    </ul>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="card">
+    <p>If you'd like to reach me, click the button below:</p>
+    <button class="btn" onclick="toggleEmail()" id="contactBtn">Show Contact</button>
+    <p id="email" style="margin-top: 10px; font-weight: bold; display: none;">
+      56018342@chindamanee.ac.th
+    </p>
+  </div>
+</section>
+
+<footer>
+  © 2025 Kavinwit Tanasiribunchai · Personal Portfolio
+</footer>
+
+<script>
+  function toggleEmail() {
+    const emailEl = document.getElementById('email');
+    const btn = document.getElementById('contactBtn');
+    if (emailEl.style.display === 'none' || emailEl.style.display === '') {
+      emailEl.style.display = 'block';
+      btn.textContent = 'Hide Contact';
+    } else {
+      emailEl.style.display = 'none';
+      btn.textContent = 'Show Contact';
+    }
+  }
+</script>
+
+</body>
+</html>
